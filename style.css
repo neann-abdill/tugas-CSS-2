@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.real-parent{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+
+}
+
+.parent {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+   justify-content:flex-start;
+   margin-top: 20px;
+   margin-bottom: 20px ;
+   margin-left: 20px;
+   margin-right: 20px;
+}
+
+.child1 {
+   
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    margin-left:20px;
+
+    
+    
+}
+
+.child2 {
+    
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+
+    
+}
+
+.child3 {
+   
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+
+    
+}
+
+.second-parent{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin-top: 20px;
+    margin-bottom: 20px ;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.child4{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+
+}
+
+.child5{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+
+}
+
+.child6{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+
+}
